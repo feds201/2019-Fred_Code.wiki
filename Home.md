@@ -18,17 +18,24 @@ Sun 2/17
     4. Need gear ratio, and tipping angle to calculate maximum acceleration and velocity. (no longer required)
     
     Ball pickup wrist:
-    1. Wrist needs to be 3 position. Down (900 counts), Up (50 counts), Home (-50 counts). Due to the wrist leaning back above the elevator frame when the elevator is deployed, it needs to set slightly forward so that it doesn't strike the elevator frame on the way down and cause damage/misalignment.
-    2. No limit switch for ball detection. Added current spike to create latch that switches from ball pickup speed, to ball holding speed.
+    1. Wrist needs to be 3 position. Down (900 counts), Up (50 counts), Home (-50 counts). Due to the wrist leaning back 
+       above the elevator frame when the elevator is deployed, it needs to set slightly forward so that it doesn't strike 
+       the elevator frame on the way down and cause damage/misalignment.
+    2. No limit switch for ball detection. Added current spike to create latch that switches from ball pickup speed, to 
+       ball holding speed.
     
   Elevator:
-    1. Revise elevator positions to 6 and remove hatch present dependency for desired position. Operator will have to cycle through all possible postions. Convert override on elevator controls to be fine motor control. Operator will use the steps to get to the desired height, and use the override if small adjustments are needed.
-    2. Elevator will need to be PID, as the elevator will slide down slowly with robot movement due to gravity. PID will allow for proper hold current.
+    1. Revise elevator positions to 6 and remove hatch present dependency for desired position. Operator will have to 
+       cycle through all possible postions. Convert override on elevator controls to be fine motor control. Operator will 
+       use the steps to get to the desired height, and use the override if small adjustments are needed.
+    2. Elevator will need to be PID, as the elevator will slide down slowly with robot movement due to gravity. PID will 
+       allow for proper hold current.
     
   Hatch Pickup:
     1. Limit switch can be released, but hatch still present due to ejector pin spacing.
     2. Remove limit switch interlock from code since this eliminates use of pins when hatch is hanging off partially
-    3. Elevator height for human player station ~-7000 encoder counts. Check during game if this can be lower to help with placing hatch higher.
+    3. Elevator height for human player station ~-7000 encoder counts. Check during game if this can be lower to help with 
+       placing hatch higher.
   
 Mon 2/18
 
