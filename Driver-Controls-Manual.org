@@ -1,4 +1,4 @@
-* Driver Manual For the 2019 FRC Robot:
+* Driver Manual For the 2019 FRC Robot
 
 ** Driver Controls
 
