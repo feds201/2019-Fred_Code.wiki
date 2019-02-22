@@ -1,15 +1,15 @@
-* Tues 2/19 - Bag Day
-** Elevator:
+** Tues 2/19 - Bag Day
+*** Elevator:
     1. Elevator lower limit switch is misbehaving. Unable to get zero position. Electrical issue. They are informed and will trouble shoot it during out of bag time.
     2. Ejector pins are working again, but there is no cap on the end to ensure that we don't crack/break a hatch, so limited testing with hatch.
     3. Elevator is sensitive. Need to be careful when raising and lowering it while still close to rocket as it may catch and get misaligned.
-** General:
+*** General:
     1. Drivers practiced for about 30 min with a few different strategies. Moving the elevator to slide the hatch onto the rocket is surprisingly effective for hatch placement, but can also cause the elevator to jump off it's rails and go askew.
     2. Elevator at Level 1 for hatch pickup at human player station. Raise to level 2 to raise hatch above brushes. Driver back the bot away from the station slightly. Lower back to level 1 so driver can use the camera. When close to, but not at target, raise elevator to the desired hatch placement level. THEN driver moves forward to final postion (to prevent elevator from catching on rocket or cargo ship). Use bar and ejector pins to place the hatch panel on the target. If hatch is stuck on bot, then can lower elevator after hatch is in position, to slide it onto the velcro. Don't do this on the 3rd level as it has a high probability of causing the elevator to become mis-aligned. It is a last resort option on lower hatch placement.
     3. Elevator at level 1 for cargo pickup at human player station. Lower elevator to level 0 so driver can use the camera. Raise elevator right before reaching tower (or cargo ship) (so forward lean doesn't catch on anything). Driver moves forward to rocket (or cargo ship). Release cargo. Driver moves back a few inches before lowering elevator (to prevent catching on anything). Lower elevator to 0 so driver can use camera.
 
-* Mon 2/18
-** Elevator:
+** Mon 2/18
+*** Elevator:
     1. Limit switches installed, however top limit switch is causing mechanical interference. 
     2. PID tuning, P=0.6?
     3. Encoder counts were used to determine positions. 
@@ -26,28 +26,28 @@
       c. Cargo Mid == 2, 13000 encoder counts (2nd cargo level on rocket)
       d. Hatch Mid == 3, 20000 encoder counts (2nd hatch level on rocket)
       e. Cargo/Hatch High == 4, 28500 encoder counts (3 hatch and cargo level on rocket)
-** Hatch Pickup:
+*** Hatch Pickup:
     1. When ejector pins are out, limit use of elevator. Pins were caught inside of rocket because the hatch was too low/off center. Elevator was used to try to adjust and that caused the pin to get bent.  Consider requesting that mechanical move them closer together.
     2. Limit switch is not serving a purpose, since it cannot reliably detect hatch present.
 
-* Sun 2/17    
-** General:
+** Sun 2/17    
+*** General:
     1. Limit switches are inverted such that when switch is not depressed (open circuit), input == 1, when switch is depressed (closed circuit), input == 0
     2. Revise robot loop time to 0.05 s (50ms) to increase head space
     3. Break mode for current reduction? Ask Andy what was done here.
     4. Need gear ratio, and tipping angle to calculate maximum acceleration and velocity. (no longer required)
-** Ball pickup wrist:
+*** Ball pickup wrist:
     1. Wrist needs to be 3 position. Down (900 counts), Up (50 counts), Home (-50 counts). Due to the wrist leaning back above the elevator frame when the elevator is deployed, it needs to set slightly forward so that it doesn't strike the elevator frame on the way down and cause damage/misalignment.
     2. No limit switch for ball detection. Added current spike to create latch that switches from ball pickup speed, to ball holding speed.
-** Elevator:
+*** Elevator:
     1. Revise elevator positions to 6 and remove hatch present dependency for desired position. Operator will have to cycle through all possible postions. Convert override on elevator controls to be fine motor control. Operator will use the steps to get to the desired height, and use the override if small adjustments are needed.
     2. Elevator will need to be PID, as the elevator will slide down slowly with robot movement due to gravity. PID will allow for proper hold current.
-** Hatch Pickup:
+*** Hatch Pickup:
     1. Limit switch can be released, but hatch still present due to ejector pin spacing.
     2. Remove limit switch interlock from code since this eliminates use of pins when hatch is hanging off partially
     3. Elevator height for human player station ~-7000 encoder counts. Check during game if this can be lower to help with placing hatch higher.
-* Sat 2/16
-** Ball pickup wrist:
+** Sat 2/16
+*** Ball pickup wrist:
     1. Determined that encoder count was reverse of motor direction. Used SetPhase(true); to reverse encoder such that motor and encoder were in sync.
     2. Set P gain to 0.6. Resulted in steady state offset of ~75 counts. 
     3. Need to determine talon SRX output values and update rate if we want to tune I term to eliminate steady state error.
