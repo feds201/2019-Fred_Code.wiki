@@ -1,4 +1,4 @@
-Driver Controls For the 2019 FRC Robot:
+* Driver Controls For the 2019 FRC Robot:
 
 Driver controls are mapped out across an Xbox One wired controller.
 the controls resemble an FPS video game.
