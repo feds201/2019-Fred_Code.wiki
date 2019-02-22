@@ -36,7 +36,7 @@
         1. Mid point 1 == -12262/-12096 == 36"/35.25" from floor to bottom of hatch rail
         1. Mid point 2 == -17000 == 50" from floor to bottom of hatch rail
         1. Distance between bottom of hatch rail and bottom of ball rail == 10"
-        1. ~460 encoder counts / inch of elevator movement. Relatively small amount of mechanical slop.
+        1. ~457 encoder counts / inch of elevator movement. Relatively small amount of mechanical slop.
     4. Hold current for elevator <3A (need to check)?
     5. Elevator converted to 5 positions:
         1. Home/Cargo Low == 0, 0 encoder counts
