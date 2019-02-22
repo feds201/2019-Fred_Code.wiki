@@ -31,19 +31,19 @@
     1. Limit switches installed, however top limit switch is causing mechanical interference. 
     2. PID tuning, P=0.6?
     3. Encoder counts were used to determine positions. 
-      a. Top limit switch (before removed) == -28654/-28687 (using -28600), 71.5" from floor to bottom of hatch rail.
-      b. Bottom limit switch (used for zero) == 0, 9" from floor to bottom of hatch rail.
-      c. Mid point 1 == -12262/-12096 == 36"/35.25" from floor to bottom of hatch rail
-      d. Mid point 2 == -17000 == 50" from floor to bottom of hatch rail
-      e. Distance between bottom of hatch rail and bottom of ball rail == 10"
-      f. ~460 encoder counts / inch of elevator movement. Relatively small amount of mechanical slop.
+        1. Top limit switch (before removed) == -28654/-28687 (using -28600), 71.5" from floor to bottom of hatch rail.
+        1. Bottom limit switch (used for zero) == 0, 9" from floor to bottom of hatch rail.
+        1. Mid point 1 == -12262/-12096 == 36"/35.25" from floor to bottom of hatch rail
+        1. Mid point 2 == -17000 == 50" from floor to bottom of hatch rail
+        1. Distance between bottom of hatch rail and bottom of ball rail == 10"
+        1. ~460 encoder counts / inch of elevator movement. Relatively small amount of mechanical slop.
     4. Hold current for elevator <3A (need to check)?
     5. Elevator converted to 5 positions:
-      a. Home/Cargo Low == 0, 0 encoder counts
-      b. Hatch Low == 1, 7000 encoder counts (human player pick up for both hatch and cargo, low rocket, cargo ship)
-      c. Cargo Mid == 2, 13000 encoder counts (2nd cargo level on rocket)
-      d. Hatch Mid == 3, 20000 encoder counts (2nd hatch level on rocket)
-      e. Cargo/Hatch High == 4, 28500 encoder counts (3 hatch and cargo level on rocket)
+        1. Home/Cargo Low == 0, 0 encoder counts
+        1. Hatch Low == 1, 7000 encoder counts (human player pick up for both hatch and cargo, low rocket, cargo ship)
+        1. Cargo Mid == 2, 13000 encoder counts (2nd cargo level on rocket)
+        1. Hatch Mid == 3, 20000 encoder counts (2nd hatch level on rocket)
+        1. Cargo/Hatch High == 4, 28500 encoder counts (3 hatch and cargo level on rocket)
 *** Hatch Pickup:
     1. When ejector pins are out, limit use of elevator. Pins were caught inside of rocket because the hatch was too low/off center. Elevator was used to try to adjust and that caused the pin to get bent.  Consider requesting that mechanical move them closer together.
     2. Limit switch is not serving a purpose, since it cannot reliably detect hatch present.
