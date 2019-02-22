@@ -2,7 +2,21 @@
 
 ** Operator Controls
 
+*** Overview
+Operator controls are mapped out across an Xbox One wired controller.
 
+The operator can control the elevator, hatch mechanism, cargo mechanism, and climber (Yet to be installed). 
+
+*** Elevator
+
+The elevator is controlled mainly with the left and right bumpers, with the left bumper being used to decrement the position, and the right bumper being used to increment it. The elevator can be set to one of five preset position. The first is home position for the low level cargo deposit on the rocket and for picking up cargo off the ground, second is hatch pickup and delivery height for the lowest hatch position, third is for the middle cargo slot on the rocket and for cargo on the cargo ship, fourth is for the middle hatch position, and fifth is for both the top hatch and cargo positions. The elevator can also be controlled manually by holding down the override button (*X*) and moving the vertical axis of the left stick. Be aware that this is meant to be used for *fine adjustment* so when in override mode the elevator moves at *minimum speed* and with almost *no torque*.
+
+*** Hatch Mechanism
+
+The hatch mechanism is controlled in two parts, the "Backplate" which has the hook and loop tape on it, and the ejector pins which push the hatch off of the backplate. The backplate is set up for a toggle type control, so you push the *B* button on the controller and the backplate extends, push it again to retract. The ejector pins however are on a hold mode, to extend them, push and hold the *A* button on the controller, as soon as you let go of A the pins will retract.
+
+
+/Note That This Picture Is Of An Xbox 360 Controller, But The Xbox One Controllers Are Functionally Identical/
 [[https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/360_controller.svg/1600px-360_controller.svg.png]]
 
 
