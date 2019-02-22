@@ -3,6 +3,24 @@
     1. Elevator lower limit switch is misbehaving. Unable to get zero position. Electrical issue. They are informed and will trouble shoot it during out of bag time.
     2. Ejector pins are working again, but there is no cap on the end to ensure that we don't crack/break a hatch, so limited testing with hatch.
     3. Elevator is sensitive. Need to be careful when raising and lowering it while still close to rocket as it may catch and get misaligned.
+    4. Encoder counts error, and holding PWM on elevator as a function of direction and position. Difference between up and down is likely the non-linearity (dead band) in the system.
+         | Position # | Direction Prior | PWM % Output | Encoder Error |
+         |------------+-----------------+--------------+---------------|
+         | 1          |  up             |  11.14       |  161          |
+         | 1          |  down           |  14.66       |  216          |
+         | 2          |  up             |  10.87       |  160          |
+         | 2          |  down           |  13.68       |  201          |
+         | 3          |  up             |  10.75       |  136          |
+         | 3          |  down           |  13.88       |  204          |
+         | 4          |  up             |  9.77        |  144          |
+*** Cargo Wrist
+    1. Took measurements on the cargo wrist holding PWM for all three setpoints. 
+         | Position | PWM % Output | Encoder Setpoint |
+         |----------+--------------+------------------|
+         | down     |  -4.2        |  1000            |
+         | up       |  0           |  75              |
+         | home     |  -3.8        |  -50             |
+
 *** General:
     1. Drivers practiced for about 30 min with a few different strategies. Moving the elevator to slide the hatch onto the rocket is surprisingly effective for hatch placement, but can also cause the elevator to jump off it's rails and go askew.
     2. Elevator at Level 1 for hatch pickup at human player station. Raise to level 2 to raise hatch above brushes. Driver back the bot away from the station slightly. Lower back to level 1 so driver can use the camera. When close to, but not at target, raise elevator to the desired hatch placement level. THEN driver moves forward to final postion (to prevent elevator from catching on rocket or cargo ship). Use bar and ejector pins to place the hatch panel on the target. If hatch is stuck on bot, then can lower elevator after hatch is in position, to slide it onto the velcro. Don't do this on the 3rd level as it has a high probability of causing the elevator to become mis-aligned. It is a last resort option on lower hatch placement.
