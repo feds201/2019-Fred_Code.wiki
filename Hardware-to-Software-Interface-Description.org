@@ -1,1 +1,29 @@
-TBD
+							
+	Input	Output	CAN ID	Description	Output		
+							
+General				Pneumatic Control Module			
+				pressure transducer, measures pressure in the system to ensure sufficient pressure for climbing. Down stream of regulator, not yet mounted			
+				Voltage Control Module			
+				RoboRio			
+				Camera			
+			Pidgeon	Gyroscope (inertial measurement)			
+							
+Ball/Hatch Manipulator	PDP ? AMP	Encoder Name	TalonSRX00	Motor Control Units	Wrist mechanism Master		
+	PDP ? AMP	?	TalonSRX01	Motor Control Units	Wrist mechanism Slave		
+	PDP ? AMP	Encoder Name	TalonSRX02	Motor Control Units	Rotating Bar for Cargo Catch/Release		
+			Solenoid03	Pneumatic Valves	hatch ejector pins		
+			Solenoid04	Pneumatic Valves	hatch plate pickup		
+							
+Drive Train	PDP ? AMP	Encoder Name	TalonSRX03	Motor Control Units	Drive Right Master		
+	PDP ? AMP	?	TalonSRX04	Motor Control Units	Drive Right Slave		
+	PDP ? AMP	Encoder Name	TalonSRX05	Motor Control Units	Drive Left Master		
+	PDP ? AMP	?	TalonSRX06	Motor Control Units	Drive Left Slave		
+			Solenoid05	Pneumatic Valves	shifter		
+							
+Elevator	PDP ? AMP	Encoder Name	TalonSRX09	Motor Control Units			
+			LS 	Rest position (lowest point)			
+							
+Climb			Solenoid01	Pneumatic Valves	climber one - Front		
+			Solenoid02	Pneumatic Valves	climber two - Back		
+	PDP ? AMP	?	TalonSRX07	Motor Control Units	Lower motor for climber		
+	PDP ? AMP	?	TalonSRX08	Motor Control Units	Lower motor for climber		
