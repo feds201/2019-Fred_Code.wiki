@@ -1,4 +1,6 @@
-TBD
+* Operator Manual For the 2019 FRC Robot
+
+** Operator Controls
 
 
 [[https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/360_controller.svg/1600px-360_controller.svg.png]]
