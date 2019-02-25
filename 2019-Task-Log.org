@@ -27,7 +27,7 @@
          | up       |  0           |  75              |
          | home     |  -3.8        |  -250*           |
 
-     **Note: this value is to have the wrist motor push the arm into the frame to prevent it moving around while driving.
+     *Note: this value is to have the wrist motor push the arm into the frame to prevent it moving around while driving.
 
 *** General:
     1. Drivers practiced for about 30 min with a few different strategies. Moving the elevator to slide the hatch onto the rocket is surprisingly effective for hatch placement, but can also cause the elevator to jump off it's rails and go askew.
