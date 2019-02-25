@@ -1,6 +1,7 @@
 ||Input|Output|CAN ID|Description|Notes|
 |+|++|++|++|++|
-|*General*||||Pneumatic Control Module||
+|*General*||||Pneumatic Control Module Hatch Control||
+|||||Pneumatic Control Module Lift Control||
 |||||pressure transducer, measures pressure in the system to ensure sufficient pressure for climbing. Down stream of regulator|
 |||||Voltage Control Module|
 |||||RoboRio|
