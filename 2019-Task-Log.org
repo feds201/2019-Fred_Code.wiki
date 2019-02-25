@@ -1,3 +1,9 @@
+** Sat 2/23 - 4 Hours Out of Bag Time
+    Majority of out of bag time was used by mechanical team. Only 15 minutes was available for programming.
+*** RoboRio:
+    1. Re-imaged RoboRio with FRC Update.
+    2. Determined CAN ID for new PCM that will be used for the pneumatic controls on the climbing mechanism.
+
 ** Tues 2/19 - Bag Day
 *** Elevator:
     1. Elevator lower limit switch is misbehaving. Unable to get zero position. Electrical issue. They are informed and will trouble shoot it during out of bag time.
