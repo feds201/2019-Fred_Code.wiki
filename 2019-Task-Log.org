@@ -28,7 +28,7 @@
          | home     |  -3.8        |  -250**           |
 
      Notes: 
-     * This value is to hold the arm slightly away from the frame so it doesn't strike it when the elevator moves up and down.
+     *This value is to hold the arm slightly away from the frame so it doesn't strike it when the elevator moves up and down.
      **This value is to have the wrist motor push the arm into the frame to prevent it moving around while driving.
 
 *** General:
