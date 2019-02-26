@@ -4,7 +4,7 @@
     1. Added items to logger to help tune I-Terms. Cargo arm has about 60 counts of slop in the deadband. If we can reduce that, then may improve smoothness of operation. Had to increase the loop time to 0.008s (8ms). That is still fast enough, but the logger is eating bandwidth so once we review data, we can disable it, and hopefully go back down to 0.002s. Out of bag time was too short to pull data files, so that will have to wait until Thurs.
     2. Camera was hot glued to fixed position as it was getting tipped by the elevator.
 *** Elevator:
-    1. Newly installed blocks have improved elevator stability. Wiring and pneumatic tubing on the cargo/hatch arm was tied down to minimize interference with the elevator frame. Lifter cylinders also have a narrow clearance to that cargo arm and may hit if not careful. Pulley string tension was initially poor and needed tightening.  Will need to be checked prior to each game.
+    1. Newly installed blocks have improved elevator stability. Wiring and pneumatic tubing on the cargo/hatch arm was tied down to minimize interference with the elevator frame. Lifter cylinders also have a narrow clearance to that cargo arm and may hit if not careful. Pulley string tension was initially poor and needed tightening.  Will need to be checked prior to each match.
     2. Bottom limit switch was still not working. Turned out a wire was accidentally severed. After that was fixed it worked fine. 
     3. Increased downward velocity of elevator to 0.3x max. 
 *** Lifter:
