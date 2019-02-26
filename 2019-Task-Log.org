@@ -7,7 +7,7 @@
     1. Newly installed blocks have improved elevator stability. Wiring and pneumatic tubing on the cargo/hatch arm was tied down to minimize interference with the elevator frame. Lifter cylinders also have a narrow clearance to that cargo arm and may hit if not careful. Pulley string tension was initially poor and needed tightening.  Will need to be checked prior to each match.
     2. Bottom limit switch was still not working. Turned out a wire was accidentally severed. After that was fixed it worked fine. 
     3. Increased downward velocity of elevator to 0.3x max. 
-*** Lifter:
+*** Climber:
     1. Pneumatics had a leak and unable to build pressure. After that was fixed, only the lifters that are on the hatch pickup side worked. The lifters on the electrical board side, get jammed because of some mechanical interference in the deployment. Traction motor remained untested. Lifter will be disabled for the first comp unless a quick fix can be figured out. There is an encoder on the lifter traction motor. Need to figure out forward travel required and determine if the lifter can be automated. Also need to time how long it takes to get to level three.
 *** Drive Practice
     1. Tried placing hatches in simulated sandstorm. Main thing is that when pre-loading a hatch, we can place it such that it will be centered when going to top level of the rocket. Preliminary strategy will be to put it on the far side of the rocket during that first 15 seconds of no defense.
