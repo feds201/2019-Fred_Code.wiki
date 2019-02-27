@@ -11,6 +11,8 @@
     1. Pneumatics had a leak and unable to build pressure. After that was fixed, only the lifters that are on the hatch pickup side worked. The lifters on the electrical board side, get jammed because of some mechanical interference in the deployment. Traction motor remained untested. Lifter will be disabled for the first comp unless a quick fix can be figured out. There is an encoder on the lifter traction motor. Need to figure out forward travel required and determine if the lifter can be automated. Also need to time how long it takes to get to level three.
 *** Drive Practice
     1. Tried placing hatches in simulated sandstorm. Main thing is that when pre-loading a hatch, we can place it such that it will be centered when going to top level of the rocket. Preliminary strategy will be to put it on the far side of the rocket during that first 15 seconds of no defense.
+    2. If elevator starts spazzing (need to look at log file as to what happened), then press X right away, and that will put it into fine control mode and lower slowly.
+    3. Pneumatic hatch pick up bar is for ROCKET ONLY. The Cargo Ship and Human Player Station have bumper recesses which make it okay to just drive up into it to pickup/place the hatch
 ** Sat 2/23 - 4 Hours Out of Bag Time
     Majority of out of bag time was used by mechanical team. Only 15 minutes was available for programming.
 *** RoboRio:
