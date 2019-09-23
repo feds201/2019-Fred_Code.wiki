@@ -3,13 +3,12 @@
 ** Driver Controls
 
 Driver controls are mapped out across an Xbox One wired controller.
-the controls resemble an FPS video game.
+The controls resemble an FPS video game.
 
 There is one joystick for moving the robot forward and backward, and one for turning left and right.
 The joystick on the left can be pushed up or down for forward or reverse, and the one on the right can be pushed side to side for turning control.
 
-The only other function is shifting. shifting can be toggled between first and second gear by pressing the "A" button
-the robot will start in first gear, but can be toggled between gears by the driver at any time by pressing the shift button.
+The robot has pneumatically acutated, two gear transmission. Shifting is toggled between first and second gear by pressing the "A" button.  The robot will start in first gear.
 first gear is has much more power then second gear, but it also makes the robot move slower, this can be desires for fine adjustments or for driving shorter distances but second gear is desired for dashing across the field at high speed. 
 
 /Note That This Picture Is Of An Xbox 360 Controller, But The Xbox One Controllers Are Functionally Identical/
