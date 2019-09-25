@@ -39,9 +39,9 @@ XBOX Controller Mapping
 
 6: Right Bumper
 
-7: Back
+7: Back (windows)
 
-8: Start
+8: Start (menu)
 
 9: Left Joystick
 
