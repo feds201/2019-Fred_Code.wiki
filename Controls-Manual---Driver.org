@@ -4,11 +4,10 @@
 
 Driver controls are mapped out across an Xbox One wired controller.  The controls resemble an FPS video game.  One joystick is used for moving the robot forward and backward, and a second one for turning left and right.  The robot has a pneumatically actuated, two gear transmission. The robot will start in first gear.
 
-In addition the driver will control the majority of the climbing mechanism. The climber consists of 4 pneumatic cylinders actuated in pairs to lift the robot in two stages as well as a motor to drive the robot forward and reverse when the main wheels are off the ground.
+In addition the driver will control the majority of the climbing mechanism. The climber consists of 4 pneumatic cylinders actuated in pairs to lift the robot in two stages as well as a motor to drive the robot forward and reverse when the main wheels are off the ground. For more information please go [HERE](https://github.com/feds201/2019-Code/wiki/Controls-Manual---Climbing-Sequence).
 
 #+ATTR_ORG: :width 50
 [[https://github.com/feds201/2019-Code/blob/master/images/xbox1_controller_small.png]][[https://github.com/feds201/2019-Code/blob/master/images/Drivetrain%20Controls.png]]
-[[https://github.com/feds201/2019-Code/blob/master/images/ClimberSequence.png]]
 
 ** Driving Strategies And Recommendations
 
@@ -16,4 +15,3 @@ In addition the driver will control the majority of the climbing mechanism. The 
 
 + Robot has a tank drive that has a wider turning radius and cannot straif. It's important to take a wider turn when approaching the target to more easily line up to it.
 
-+ Climber will require at least 30 seconds for the inexperienced driver, and <20 seconds for a more experienced driver. Pneumatic cylinders can have a slight delay. The driver must be patient and ensure the cylinders are fully deployed between actuations. Front pair of cylinders will struggle with retracting, if the bot is too close to the platform, while elevated.
