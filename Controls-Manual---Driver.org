@@ -6,7 +6,7 @@ Driver controls are mapped out across an Xbox One wired controller.  The control
 
 In addition the driver will control the majority of the climbing mechanism. The climber consists of 4 pneumatic cylinders actuated in pairs to lift the robot in two stages as well as a motor to drive the robot forward and reverse when the main wheels are off the ground. For more information please go [[https://github.com/feds201/2019-Code/wiki/Controls-Manual---Climbing-Sequence][HERE.]]
 
-
+*
 
 [[https://github.com/feds201/2019-Code/blob/master/images/xbox1_controller_small.png]][[https://github.com/feds201/2019-Code/blob/master/images/Drivetrain%20Controls.png]]
 
