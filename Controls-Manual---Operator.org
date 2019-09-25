@@ -11,13 +11,11 @@ The operator can control the elevator, hatch mechanism, cargo mechanism, and ass
 
 The elevator is controlled mainly with the left and right bumpers, with the left bumper being used to decrement the position, and the right bumper being used to increment it. The elevator can be set to one of five preset position. The first is home position for the low level cargo deposit on the rocket and for picking up cargo off the ground, second is hatch pickup and delivery height for the lowest hatch position, third is for the middle cargo slot on the rocket and for cargo on the cargo ship, fourth is for the middle hatch position, and fifth is for both the top hatch and cargo positions. The elevator can also be controlled manually by holding down the override button (*X*) and moving the *vertical axis of the left stick*. Be aware that this is meant to be used for *fine adjustment* so when in override mode the elevator moves at *minimum speed* and with almost *no torque*.
 
-*** Hatch Mechanism
+*** Cargo Manipulator
+
+*** Hatch Manipulator
 
 The hatch mechanism has only one control. The "Hatch Bar" which has a small hook on it to pick hatches up from their center. The Hatch Bar has a toggle control. The only time the bar is used, is to place hatches on the rocket, as there is no bumper recess. For the cargo ship the bar can stay in the retracted position.
-
-*** Cargo Mechanism
-
-
 
 [[https://github.com/feds201/2019-Code/blob/master/images/xbox1_controller_small.png]]
 [[https://github.com/feds201/2019-Code/blob/master/images/Operator-controls.png]]
