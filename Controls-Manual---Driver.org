@@ -13,6 +13,6 @@ first gear is has much more power then second gear, but it also makes the robot 
 
 /Note That This Picture Is Of An Xbox 360 Controller, But The Xbox One Controllers Are Functionally Identical/
 
-![xbox controller](https://github.com/feds201/2019-Code/blob/master/images/xbox-drawing-controller-6.png)
+[[https://github.com/feds201/2019-Code/blob/master/images/xbox-drawing-controller-6.png]]
 
 ** Driving Strategies And Recommendations   
