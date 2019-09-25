@@ -15,4 +15,7 @@ The elevator is controlled mainly with the left and right bumpers, with the left
 
 The hatch mechanism is controlled in two parts, the "Backplate" which has the hook and loop tape on it, and the ejector pins which push the hatch off of the backplate. The backplate is set up for a toggle type control, so you push the *B* button on the controller and the backplate extends, push it again to retract. The ejector pins however are on a hold mode, to extend them, push and hold the *A* button on the controller, as soon as you let go of *A* the pins will retract.
 
+[[https://github.com/feds201/2019-Code/blob/master/images/xbox1_controller_small.png]]
+[[https://github.com/feds201/2019-Code/blob/master/images/Operator-controls.png]]
+
 ** Strategies And Recommendations
