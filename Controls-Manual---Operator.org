@@ -5,11 +5,9 @@
 *** Overview
 Operator controls are mapped out across an Xbox One wired controller.
 
-The operator can control the elevator, hatch mechanism, cargo mechanism, and assists the driver with the climber.
+The operator controls the elevator, hatch manipulator, and cargo manipulator.
 
 In addition the operator will assist the driver with the climbing mechanism. For more information please go [[https://github.com/feds201/2019-Code/wiki/Controls-Manual---Climbing-Sequence][HERE.]]
-
-* 
 
 *** Elevator
 
