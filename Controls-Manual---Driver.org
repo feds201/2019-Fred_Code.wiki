@@ -9,12 +9,17 @@ Driver controls are mapped out across an Xbox One wired controller.  The control
 One joystick is used for moving the robot forward and backward, and a second one for turning left and right.
 
 The robot has a pneumatically actuated, two gear transmission. The robot will start in first gear.
-First gear is has more power and less speed than second gear. Use first gear for fine positional adjustments in front of the target. Use second gear to move quickly across the field.
 
 [[https://github.com/feds201/2019-Code/blob/master/images/Drivetrain%20Controls.png]]
 
-In addition the driver will control the majority of the climbing mechanism. The climber consists of 4 pneumatic cylinders actuated in pairs to lift the robot in two stages. Climbing sequence is described below
+In addition the driver will control the majority of the climbing mechanism. The climber consists of 4 pneumatic cylinders actuated in pairs to lift the robot in two stages. Climbing sequence is described below.
 
 [[https://github.com/feds201/2019-Code/blob/master/images/ClimberSequence.png]]
 
-** Driving Strategies And Recommendations   
+** Driving Strategies And Recommendations
+
+* First gear is has more power and less speed than second gear. Use first gear for fine positional adjustments in front of the target. Use second gear to move quickly across the field.
+
+* Robot has a tank drive that has a wider turning radius and cannot straif. It's important to take a wider turn when approaching the target to more easily line up to it.
+
+* Climber will require at least 30 seconds for the inexperienced driver, and <20 seconds for a more experienced driver.
