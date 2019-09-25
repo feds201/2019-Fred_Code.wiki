@@ -2,17 +2,19 @@
 
 ** Driver Controls
 
-Driver controls are mapped out across an Xbox One wired controller.
-The controls resemble an FPS video game.
+[[https://github.com/feds201/2019-Code/blob/master/images/xbox1_controller.png]]
 
-There is one joystick for moving the robot forward and backward, and one for turning left and right.
-The joystick on the left can be pushed up or down for forward or reverse, and the one on the right can be pushed side to side for turning control.
+Driver controls are mapped out across an Xbox One wired controller.  The controls resemble an FPS video game.
 
-The robot has pneumatically acutated, two gear transmission. Shifting is toggled between first and second gear by pressing the "A" button.  The robot will start in first gear.
-first gear is has much more power then second gear, but it also makes the robot move slower, this can be desires for fine adjustments or for driving shorter distances but second gear is desired for dashing across the field at high speed. 
+One joystick is used for moving the robot forward and backward, and a second one for turning left and right.
 
-/Note That This Picture Is Of An Xbox 360 Controller, But The Xbox One Controllers Are Functionally Identical/
+The robot has a pneumatically actuated, two gear transmission. The robot will start in first gear.
+First gear is has more power and less speed than second gear. Use first gear for fine positional adjustments in front of the target. Use second gear to move quickly across the field.
 
-[[https://github.com/feds201/2019-Code/blob/master/images/xbox-drawing-controller-6.png]]
+[[https://github.com/feds201/2019-Code/blob/master/images/Drivetrain%20Controls.png]]
+
+In addition the driver will control the majority of the climbing mechanism. The climber consists of 4 pneumatic cylinders actuated in pairs to lift the robot in two stages. Climbing sequence is described below
+
+[[https://github.com/feds201/2019-Code/blob/master/images/ClimberSequence.png]]
 
 ** Driving Strategies And Recommendations   
