@@ -4,7 +4,7 @@
 
 Driver controls are mapped out across an Xbox One wired controller.  The controls resemble an FPS video game.  One joystick is used for moving the robot forward and backward, and a second one for turning left and right.  The robot has a pneumatically actuated, two gear transmission. The robot will start in first gear.
 
-In addition the driver will control the majority of the climbing mechanism. The climber consists of 4 pneumatic cylinders actuated in pairs to lift the robot in two stages as well as a motor to drive the robot forward and reverse when the main wheels are off the ground. For more information please go [HERE](https://github.com/feds201/2019-Code/wiki/Controls-Manual---Climbing-Sequence).
+In addition the driver will control the majority of the climbing mechanism. The climber consists of 4 pneumatic cylinders actuated in pairs to lift the robot in two stages as well as a motor to drive the robot forward and reverse when the main wheels are off the ground. For more information please go [[https://github.com/feds201/2019-Code/wiki/Controls-Manual---Climbing-Sequence][HERE.]]
 
 #+ATTR_ORG: :width 50
 [[https://github.com/feds201/2019-Code/blob/master/images/xbox1_controller_small.png]][[https://github.com/feds201/2019-Code/blob/master/images/Drivetrain%20Controls.png]]
