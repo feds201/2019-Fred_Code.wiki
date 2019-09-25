@@ -71,7 +71,8 @@
         1. Cargo Mid == 2, 13000 encoder counts (2nd cargo level on rocket)
         1. Hatch Mid == 3, 20000 encoder counts (2nd hatch level on rocket)
         1. Cargo/Hatch High == 4, 28500 encoder counts (3 hatch and cargo level on rocket)
-        1. Link to encoder counts vs. height chart. [[https://drive.google.com/open?id=1_MgX01s9dLl5d2KGGddf6Hj6laLanayP]]
+        1. Link to encoder counts vs. height chart. 
+[[https://github.com/feds201/2019-Code/blob/master/images/Encoder%20Count%20vs%20Height%20from%20Floor%20to%20Bottom%20of%20Hatch%20Rail.png]]
 
 *** Hatch Pickup:
     1. When ejector pins are out, limit use of elevator. Pins were caught inside of rocket because the hatch was too low/off center. Elevator was used to try to adjust and that caused the pin to get bent.  Consider requesting that mechanical move them closer together.
