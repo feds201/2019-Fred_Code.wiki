@@ -1,3 +1,6 @@
+** First competition in Southfield on 3/1
+    All remaining work was tracked using the Kanban located [[https://github.com/feds201/2019-Code/projects/1][HERE.]]
+
 ** Mon 2/25 - 2 Hours Out of Bag Time
     Majority of out of bag time was used by mechanical/electrical team. Only 30 minutes was available for programming/drive team.
 *** General:
