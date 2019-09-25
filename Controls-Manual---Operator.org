@@ -20,4 +20,4 @@ The hatch mechanism has only one control. The "Hatch Bar" which has a small hook
 [[https://github.com/feds201/2019-Code/blob/master/images/xbox1_controller_small.png]]
 [[https://github.com/feds201/2019-Code/blob/master/images/Operator-controls.png]]
 
-** Strategies And Recommendations
+** Operator Strategies And Recommendations
