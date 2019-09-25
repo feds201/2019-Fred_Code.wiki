@@ -14,5 +14,5 @@ In addition the driver will control the majority of the climbing mechanism. The 
 
 + First gear is has more power and less speed than second gear. Use first gear for fine positional adjustments in front of the target. Use second gear to move quickly across the field.
 
-+ Robot has a tank drive that has a wider turning radius and cannot straif. It's important to take a wider turn when approaching the target to more easily line up to it.
++ Robot has a tank drive that cannot straif. It's important to take a wider turn when approaching the target to more easily line up to it.
 
