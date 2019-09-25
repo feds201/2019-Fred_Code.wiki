@@ -8,6 +8,7 @@
 
 ** Climbing Strategies And Recommendations
 
++ Make sure the bot is in first gear prior to climbing, so that fine adjustments can be made.
 + Climber will require at least 30 seconds for the inexperienced driver, and <20 seconds for a more experienced driver. 
 + Pneumatic cylinders can have a slight delay. The driver must be patient and ensure the cylinders are fully deployed between actuations. 
 + Front pair of cylinders will struggle with retracting, if the bot is too close to the platform, while elevated.
