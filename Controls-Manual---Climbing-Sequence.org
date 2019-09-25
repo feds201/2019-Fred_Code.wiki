@@ -6,4 +6,6 @@
 
 [[https://github.com/feds201/2019-Code/blob/master/images/ClimberSequence.png]]
 
-+ Climber will require at least 30 seconds for the inexperienced driver, and <20 seconds for a more experienced driver. Pneumatic cylinders can have a slight delay. The driver must be patient and ensure the cylinders are fully deployed between actuations. Front pair of cylinders will struggle with retracting, if the bot is too close to the platform, while elevated.
++ Climber will require at least 30 seconds for the inexperienced driver, and <20 seconds for a more experienced driver. 
++ Pneumatic cylinders can have a slight delay. The driver must be patient and ensure the cylinders are fully deployed between actuations. 
++ Front pair of cylinders will struggle with retracting, if the bot is too close to the platform, while elevated.
