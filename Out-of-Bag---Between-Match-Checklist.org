@@ -1,0 +1,29 @@
+* Out Of Bag			
+** General	
+-       Make sure RoboRio has been updated per game manual.				
+-	Check for correct programming loop time (no overruns)
+-	Download log files and clear from RoboRio
+- 	Check belt tension for both drive belts and ball pickup belt					
+- 	Charge air system and check for pneumatic leaks		
+- 	Check wheels are tight.
+-	Check for loose collars on ball pickup/hatch mechanism			
+- 	Check for unsecured wires/hoses/belts			
+- 	Transmission inspection	
+** Elevator		
+-	Re-calibrate Elevator positions for actual field conditions 			
+-	Measure to get lowest possible hatch position at human player station			
+-	Verify Elevator Limit Switch (elevator position zeroed out properly)			
+- 	Verify elevator clearance of wires and and hoses coming out the back	
+- 	Check chain tension			
+- 	Verify elevator strings have sufficient tension and are properly tied	
+- 	Make sure elevator is straight	
+						
+* Pre-Match Checklist (Things to do when the robot is getting set up on the field)		
+- Robot is powered on
+- Radio is connected
+- Calibrate Pickup Arm				
+- Verify lift cylinders are far enough apart so that the elevator doesn't strike them during travel				
+- Verify strings are on the pulley.				
+- Verify air pressure				
+- Verify Camera Position and camera USB is plugged in				
+- Check battery strapped in and properly connected							
