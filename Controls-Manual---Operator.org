@@ -11,23 +11,27 @@ In addition the operator will assist the driver with the climbing mechanism. For
 
 *** Elevator
 
-The elevator is controlled mainly with the left and right bumpers. The left bumper decrements (lowers) the elevator position, and the right bumper increments (raises) it. The elevator can be set to one of five preset position. The first is home position for the low level cargo deposit on the rocket and for picking up cargo off the ground, second is hatch pickup and delivery height for the lowest hatch position, third is for the middle cargo slot on the rocket and for cargo on the cargo ship, fourth is for the middle hatch position, and fifth is for both the top hatch and cargo positions. The elevator can also be controlled manually by holding down the override button (*X*) and moving the *vertical axis of the left stick*. Be aware that this is meant to be used for *fine adjustment* so when in override mode the elevator moves at *minimum speed* and with almost *no torque*.
+The elevator is controlled mainly with the left and right bumpers. The left bumper decrements (lowers) the elevator position, and the right bumper increments (raises) it. The elevator can be set to one of five preset positions described below. 
+1. Home position for the low level cargo deposit on the rocket and for picking up cargo off the ground
+1. Hatch sandstorm/pickup, height for ensuring the hatch is secured on the hook prior to exiting the hab or the feeder station.
+1. Centering a hatch onto the cargoship or lowest rocket
+1. Middle cargo slot on the rocket and for cargo on the cargo ship
+1. Middle hatch position 
+1. Max height (almost top cargo position)
 
-Home/Cargo Low, Hatch Pickup, Hatch Low, Cargo Mid, Hatch Mid, Max height (not quite tall enough for cargo high)
+The elevator can also be controlled manually by holding down the override button (*X*) and moving the *vertical axis of the left stick*. Be aware that this is meant to be used for *fine adjustment* so when in override mode the elevator moves at *minimum speed* and with almost *no torque*.
+
+To collect a hatch from the human player station, center the bot on the hatch pick up. Go to elevator position 2. Have the human player verify that the pick up hook is in good position. Fine motor up the elevator until the hook catches the hatch (human player to verify). Drive backwards away from station.
 
 *** Cargo Manipulator
 
-arm up/down
-
-intake
-
-eject
+Use (*Y*) to raise and lower the arm. Approach cargo with the arm down and the intake running. Driver to attempt to center onto the cargo at approach. When cargo is locked in, raise arm. Do not raise elevator for depositing cargo until driver gives okay as the cargo will block the camera.
 
 *** Hatch Manipulator
 
 The hatch mechanism has only one control. The "Hatch Bar" which has a small hook on it to pick hatches up from their center. The Hatch Bar has a toggle control. The only time the bar is used, is to place hatches on the rocket, as there is no bumper recess. For the cargo ship the bar can stay in the retracted position.
 
+For placing cargo on the rocket: Driver approaches rocket and centers onto the bottom hatch opening. Once centered, the operator raises the elevator to the desired placement position. Operator deploys the hatch bar using button (*A*). Operator fine motors elevator down an inch or so. Driver backs away from rocket.  Operator retracts the hatch bar. It is critical that the operator and driver communicate or the hatch panel will stay caught on the hook when the driver backs away.
+
 [[https://github.com/feds201/2019-Code/blob/master/images/xbox1_controller_small.png]]
 [[https://github.com/feds201/2019-Code/blob/master/images/Operator-controls.png]]
-
-** Operator Strategies And Recommendations
