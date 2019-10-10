@@ -1,4 +1,4 @@
-*Page is incomplete*
+* Page is incomplete
 
 
 ||Input|Output|CAN ID|Description|Notes|
