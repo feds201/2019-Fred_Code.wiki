@@ -10,8 +10,8 @@
 |*Ball/Hatch Manipulator*|PDP ? AMP|Encoder Name|TalonSRX00|Motor Control Units|Wrist mechanism Master|
 ||PDP ? AMP|?|TalonSRX01|Motor Control Units|Wrist mechanism Slave|
 ||PDP ? AMP|Encoder Name|TalonSRX02|Motor Control Units|Rotating Bar for Cargo Catch/Release|
-||||Solenoid03|Pneumatic Valves|hatch ejector pins|
-||||Solenoid04|Pneumatic Valves|hatch plate pickup|
+||||Solenoid03|Pneumatic Valves|hatch ejector pins (no longer used|
+||||Solenoid04|Pneumatic Valves|hatch bar|
 |*Drive Train*|PDP ? AMP|Encoder Name|TalonSRX03|Motor Control Units|Drive Right Master|
 ||PDP ? AMP|?|TalonSRX04|Motor Control Units|Drive Right Slave|
 ||PDP ? AMP|Encoder Name|TalonSRX05|Motor Control Units|Drive Left Master|
