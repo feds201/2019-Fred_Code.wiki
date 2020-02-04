@@ -9,6 +9,6 @@ This Wiki will act as a place to keep track of daily progress, robot controls, s
 *** [[https://github.com/feds201/2019-Fred_Code/wiki/1.0-Driver-Controls][Driver:]]
 The Driver controls the movement of the robot (The Drivetrain) and climbing system.
 
-*** [[https://github.com/feds201/2019-Code/wiki/Controls-Manual---Operator][Operator:]]
+*** [[https://github.com/feds201/2019-Fred_Code/wiki/2.0-Operator-Controls][Operator:]]
 The Operator controls all secondary functions of the robot, including the elevator, the cargo mechanism, and the hatch mechanism.        
   
