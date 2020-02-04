@@ -6,7 +6,7 @@ This Wiki will act as a place to keep track of daily progress, robot controls, s
 
 *All driver and operator controls will be posted and updated as necessary in their respective wiki pages*
 
-*** [[https://github.com/feds201/2019-Code/wiki/Controls-Manual---Driver][Driver:]]
+*** [[https://github.com/feds201/2019-Fred_Code/wiki/1.0-Driver-Controls][Driver:]]
 The Driver controls the movement of the robot (The Drivetrain) and climbing system.
 
 *** [[https://github.com/feds201/2019-Code/wiki/Controls-Manual---Operator][Operator:]]
